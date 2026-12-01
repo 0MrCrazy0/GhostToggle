@@ -1,0 +1,8 @@
+# Stats-UI parts manifest v2
+file=Stats-UI-Setup-2.5.0.exe
+size=52614686
+sha256=366f1fdf13af294fe55a1abc3218dda22660c62bd105e23ed5c7d27d66591e78
+count=3
+part=Stats-UI-Setup-2.5.0.exe.001 24000000 ab073c15a8ecf4392f05459e1e025d41b9829a22cfb55093a671d4b8c7b7ce0a
+part=Stats-UI-Setup-2.5.0.exe.002 24000000 bcce4d46aa0427a98b43436bb118cafa9d2332770bfe62baa90d0dff9a029b8f
+part=Stats-UI-Setup-2.5.0.exe.003 4614686 8e955f0ef0c05967eb28da221b5b0ed805c6a620773f010d3d88489255e2d416
