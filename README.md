@@ -6,9 +6,11 @@ Online, Away, Invisible or Do Not Disturb, for every program at once. Windows 10
 *Formerly **Stats-UI** - installing GhostToggle over Stats-UI keeps all your settings, teaching and paired phones.*
 No passwords or account tokens: GhostToggle only clicks in the official apps on your PC.
 
+Website: **<https://0mrcrazy0.github.io/GhostToggle/>** · Download: **<https://github.com/0MrCrazy0/GhostToggle/releases/latest>**
+
 ## Download & install
 
-1. Go to **[Releases › Latest](https://github.com/0MrCrazy0/status/releases/latest)**.
+1. Go to **[Releases › Latest](https://github.com/0MrCrazy0/GhostToggle/releases/latest)**.
 2. Under **Assets**, click **`GhostToggle-Setup-x.y.z.exe`** to download it.
 3. Double-click the downloaded file, then click **Next › Install › Finish**. No administrator password needed.
 
@@ -42,12 +44,14 @@ Your phone stays paired. Remove a phone any time in Settings › Phone remote. I
 ## Updating
 
 In GhostToggle click **Check for updates › Download and install**, or download the newest Setup from
-[Releases › Latest](https://github.com/0MrCrazy0/status/releases/latest) and run it. Your settings and teaching are kept.
+[Releases › Latest](https://github.com/0MrCrazy0/GhostToggle/releases/latest) and run it. Your settings and teaching are kept.
+Updates come from this repository, **0MrCrazy0/GhostToggle** (Settings › Updates). Older versions that still
+show `0MrCrazy0/status` there switch to the new name by themselves once you install 2.7.2 or newer.
 
 ## Problems?
 
 Click **Copy diagnostics** in the main window. A zip appears on your Desktop (no passwords or codes in it).
-[Open an issue](https://github.com/0MrCrazy0/status/issues) and attach it.
+[Open an issue](https://github.com/0MrCrazy0/GhostToggle/issues) and attach it.
 
 ## Coming from Stats-UI?
 
