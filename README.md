@@ -33,4 +33,3 @@ Click **Copy diagnostics** in the main window, then [open an issue](https://gith
 ## Uninstall
 
 Windows **Settings › Apps › Installed apps › GhostToggle › Uninstall**.
-
