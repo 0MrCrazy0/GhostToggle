@@ -108,7 +108,7 @@ Some programs do not provide a supported status command, so GhostToggle learns t
 
 Teach each required status once. If the app changes its layout or moves its status menu, teach that status again. Teaching records UI locations/actions; it does not collect your account password.
 
-**Xbox note for 2.8.11 and later:** GhostToggle remembers the Xbox state it last set instead of trying to read back a status that the Xbox app does not reliably expose. If the Xbox app and GhostToggle's remembered state get out of sync, use **“Xbox shows the opposite? Fix it”** on the Xbox row to resynchronise the remembered state. This correction changes GhostToggle's remembered state; it does not click the Xbox app.
+**Xbox note for 2.8.12 and later:** GhostToggle remembers the Xbox state it last set instead of trying to read back a status that the Xbox app does not reliably expose. If the Xbox app and GhostToggle's remembered state get out of sync, use **“Xbox shows the opposite? Fix it”** on the Xbox row to resynchronise the remembered state. This correction changes GhostToggle's remembered state; it does not click the Xbox app.
 
 ---
 
