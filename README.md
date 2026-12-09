@@ -1,124 +1,111 @@
-# GhostToggle
+<div align="center">
+  <img src="assets/branding/ghosttoggle-social-preview.png" alt="GhostToggle — control your gaming presence from one simple Windows app" width="100%">
+</div>
 
-**Take control of your gaming presence from one simple Windows app.**
+<div align="center">
+  **A free Windows app for managing your gaming presence.**
 
-GhostToggle is a free Windows desktop utility that helps you manage your online presence across Steam, Discord, the Xbox app and supported game launchers. Instead of opening each app and changing its status separately, you can use one clean interface, a system-tray menu, or an optional phone remote on your home network.
-
-[**Download the latest GhostToggle installer**](https://github.com/0MrCrazy0/GhostToggle/releases/latest) · [Website](https://0mrcrazy0.github.io/GhostToggle/) · [Report a bug](https://github.com/0MrCrazy0/GhostToggle/issues)
-
-- **Latest version:** 2.8.18
-- **Platform:** Windows 10 and Windows 11 (64-bit)
-- **Price:** Free
-- **Installer:** `GhostToggle-Setup-x.y.z.exe` from the latest GitHub Release
-
-> **New to GitHub?** You do not need the source code, Python, or a developer setup. Download the Windows `.exe` installer from the Releases page linked above.
-
-### Latest release: 2.8.18
-
-- **Reliable tray status indicators:** the Windows tray popup uses native coloured menu icons rather than emoji glyphs, so the status dots retain their intended colours. Green = Online, yellow = Away / Idle, red = Busy / Do Not Disturb, purple = Invisible / Offline, orange = unknown or failed, and white = no status known yet.
-- **Manual Invisible / Offline screen blanking:** optionally blank your screens after your PC has genuinely been idle for your chosen delay. Keyboard, mouse and controller activity resets the timer; fullscreen games and detected microphone calls defer blanking. This is independent of automatic away blanking and is off by default.
-- **More dependable Windows builds:** the developer build process now creates its package environment in a short path under `%LOCALAPPDATA%\GTBuild`, avoiding common Windows path-length failures when the source is extracted inside deeply nested folders.
+  [Download the latest version](https://github.com/0MrCrazy0/GhostToggle/releases/latest) ·
+  [Project website](https://0mrcrazy0.github.io/GhostToggle/) ·
+  [Report a bug](https://github.com/0MrCrazy0/GhostToggle/issues)
+</div>
 
 ---
 
-## What does GhostToggle do?
+## About GhostToggle
 
-GhostToggle gives you one place to manage supported apps and launchers:
+GhostToggle brings your gaming presence into one place. Manage supported apps individually or apply a shared status preset from the main window, Windows system tray, or optional phone remote on your home network.
 
-- **Change several statuses together:** apply a shared Online, Away / Idle, Invisible / Offline or Do Not Disturb preset to the enabled apps that support it.
-- **Control apps individually:** choose a status for one program without changing the others.
-- **Use the system tray:** keep GhostToggle running in the Windows notification area and access quick actions without keeping the main window open.
-- **Automate your away status:** optionally react when your PC has been idle, then restore your previous statuses when you return.
-- **Create schedules and presets:** save combinations of statuses and schedule supported actions.
-- **Manage your screens:** blank displays with a black overlay and show them again when you want. Optional compatible smart-TV controls are available.
-- **Use your phone (optional):** pair a phone on your trusted home network to control GhostToggle remotely.
+- **Current version:** 3.0.0
+- **Platform:** Windows 10 and Windows 11 (64-bit)
+- **Price:** Free
+- **Download:** Windows installer from [GitHub Releases](https://github.com/0MrCrazy0/GhostToggle/releases/latest)
 
-GhostToggle works with the applications installed on your PC. It does not ask for your account passwords or tokens, and it does not inject into or modify your games. Some apps expose status controls differently, so availability and setup steps vary by program.
+GhostToggle works with the applications installed on your PC. It does not ask for your account passwords or tokens, and it does not inject into or modify your games. Supported actions vary by application.
 
-## Download and install (Windows)
+## Features
 
-1. Open the official [GhostToggle Latest Release](https://github.com/0MrCrazy0/GhostToggle/releases/latest) page.
-2. Find the **Assets** section for the newest release.
-3. Download the file named like **`GhostToggle-Setup-2.8.18.exe`** (the version number may be newer). This is the Windows installer. You normally do not need the source-code ZIP.
-4. When the download finishes, open your Downloads folder and double-click the installer.
-5. If Windows asks for permission to make changes, check that the file came from the official GhostToggle GitHub release before continuing.
-6. Follow the installer screens. Choose any optional shortcuts or startup options offered, then select **Install** and **Finish**.
-7. Open **GhostToggle** from the Windows Start menu or the desktop shortcut, if you selected one.
+- **One-click status presets:** Set enabled apps to Online, Away / Idle, Invisible / Offline or Do Not Disturb where supported.
+- **Individual app controls:** Change one app's status without changing the others.
+- **Supported apps and launchers:** Built-in support for Steam, Discord and the Xbox app for Windows, plus configurable profiles for supported launchers such as Battle.net, EA app, Ubisoft Connect, GOG Galaxy and Riot Client.
+- **System-tray controls:** Keep GhostToggle available from the Windows notification area for quick status and screen actions.
+- **Away automation:** Optionally detect PC inactivity, apply your chosen status, blank your screens after a delay and restore your previous statuses when you return.
+- **Manual Invisible / Offline blanking:** An independent option can blank your screens after your PC has been idle for your selected delay after you manually set Invisible / Offline.
+- **Screen blanking:** Cover displays with a black overlay while keeping them connected to Windows.
+- **Optional smart-TV controls:** Pair a compatible TV on your local network, use available power controls and optionally wake it when you return to your PC.
+- **Optional phone remote:** Control GhostToggle from a phone on the same trusted home network.
+- **Schedules and presets:** Save status combinations and schedule supported actions.
 
-**You do not need Python, Git, Visual Studio, or any programming tools to install the published `.exe`.**
+### Supported apps
 
-### Windows SmartScreen / “Windows protected your PC”
+GhostToggle includes support for Steam, Discord and the Xbox app for Windows, with configurable launcher profiles for Battle.net, EA app, Ubisoft Connect, GOG Galaxy and Riot Client. Some apps expose status controls differently and may require a one-time **Teach** setup. Xbox Game Bar is not a supported target; GhostToggle targets the Xbox app for Windows.
 
-GhostToggle's installer is currently not code-signed, so Windows SmartScreen may show a warning when you first run it. This warning can appear for unsigned or less commonly downloaded apps; it is not, by itself, proof that a file is malicious.
+## Download and install
 
-Only proceed if you intentionally downloaded the installer from this project's official [GitHub Releases page](https://github.com/0MrCrazy0/GhostToggle/releases/latest) and are comfortable running it. If you choose to continue, Windows may show **More info** followed by **Run anyway**. If you are unsure about the file or its source, cancel and do not run it. Never bypass a warning for an installer from an unknown website or third party.
+1. Open the [latest GhostToggle release](https://github.com/0MrCrazy0/GhostToggle/releases/latest).
+2. In the **Assets** section, download the Windows installer named similar to `GhostToggle-Setup-3.0.0.exe` (the version number may change).
+3. Open the downloaded installer and follow the setup steps.
+4. Launch GhostToggle from the Windows Start menu or desktop shortcut.
 
-## First launch and setup
+You do **not** need Python, Git, Visual Studio or developer tools to install the published Windows installer. Most users should download the installer, not the source-code ZIP.
 
-On first launch, follow the setup guide to select the programs you want GhostToggle to manage and review the optional features. You can revisit settings later.
+### Windows SmartScreen
 
-1. **Choose programs:** enable the apps and launchers you want to control.
-2. **Review screens:** check the displays Windows detects. Smart-TV discovery and control are optional.
-3. **Choose automation:** configure away/return behaviour if you want it. You can leave automation disabled and change it later.
-4. **Phone remote (optional):** enable it only if you want to pair a phone on your trusted home network.
+The installer may be unsigned, so Windows SmartScreen can display a warning. Only continue if you intentionally downloaded the installer from the official GhostToggle GitHub Releases page and are comfortable running it. If you are unsure about the file or its source, cancel and do not run it. Never bypass a warning for an installer from an unknown source.
 
-## Main features
+## Getting started
 
-### One-click status presets
+On first launch, follow the setup guide to choose the programs you want GhostToggle to manage and review the optional features. You can change these choices later in Settings.
 
-Use **Set all at once** in the main window to apply a shared status to enabled programs. You can also set a status on an individual program row. The exact choices depend on what each target app supports; GhostToggle uses the closest supported equivalent for a shared preset.
+1. **Choose apps:** Enable the apps and launchers you want GhostToggle to control.
+2. **Review displays:** Check the screens Windows detects. Smart-TV discovery and control are optional.
+3. **Configure automation:** Choose whether GhostToggle should react to PC inactivity, change your status, blank screens and restore your previous status when you return.
+4. **Pair the phone remote (optional):** Enable it in **Settings → Phone remote** and scan its QR code from a phone on your trusted home network.
 
-### Supported apps and launchers
+## Changing your status
 
-GhostToggle includes built-in support for Steam, Discord and the Xbox app for Windows, plus profiles for supported launchers such as Battle.net, EA app, Ubisoft Connect, GOG Galaxy and Riot Client. The available actions depend on each app's own interface and may require one-time setup. You can also add a custom launcher when it has a usable presence/status menu.
+Use **Set all at once** to apply a shared status to enabled apps, or use the controls on an individual app row to change only that app. The exact status choices depend on what each target application supports; GhostToggle uses the closest supported equivalent for a shared preset.
 
-**Xbox note:** GhostToggle targets the normal Xbox app for Windows. Xbox Game Bar is a protected Windows overlay and is not a supported target.
+Some apps require one-time setup through **Teach**. Open the target app, choose **Teach** in GhostToggle, follow the on-screen instructions and save the action. If the target app changes its interface, you may need to teach that action again.
 
-### Teaching status actions
+The system-tray menu provides quick access to supported status presets and other available actions. Its status indicators use these meanings: green = Online, yellow = Away / Idle, red = Busy / Do Not Disturb, purple = Invisible / Offline, orange = unknown or failed, and white = no status known yet.
 
-Some programs do not provide a direct status-control interface. For those apps, GhostToggle can learn the normal menu interaction through its **Teach** workflow. Open the target app, choose **Teach** in GhostToggle, follow the on-screen instructions, and save the action. If the target app changes its layout, you may need to teach that status again. Teaching records the interaction; it does not ask for your account password.
+## Automation and returning to your PC
 
-### System tray
+In **Settings**, you can configure GhostToggle to detect when your PC has been idle, apply a selected status such as Away / Idle, blank your screens after a further delay, and restore your previous statuses when you return. You choose the delays and whether restoration happens automatically or asks you first.
 
-Choose **Hide to tray** to keep GhostToggle available in the Windows notification area. Right-click its tray icon for quick status presets and other available actions. The popup shows a coloured status indicator beside each supported app, using native Windows menu icons (not emoji characters). The icon may be inside the small `^` hidden-icons menu beside the taskbar clock.
+This is separate from **Settings → Screens → Blank my screens when I manually set Invisible / Offline**. When enabled, successfully setting Invisible / Offline yourself starts an inactivity timer. Keyboard, mouse or controller activity resets that timer. Full-screen games and detected microphone calls defer blanking. This option is off by default and does not replace the automatic away settings.
 
-### Away automation and schedules
+## Screen blanking and smart-TV controls
 
-In **Settings**, you can optionally configure GhostToggle to respond when your PC has been idle, change selected statuses, blank screens after a delay, and restore your previous statuses when you return. You can also create schedules for supported status and screen actions. Automation is configurable; review the settings and choose the behaviour you want.
+Screen blanking places a black overlay over a display while leaving the monitor connected to Windows. It is not the same as turning off or disconnecting a monitor. Use the available **Show screens** controls, tray actions or configured return-from-blank behaviour to bring the picture back.
 
-There is also a separate **Blank my screens when I manually set Invisible / Offline** option under **Settings → Screens**. When enabled, a successful manual Invisible / Offline change arms an inactivity timer. The screens blank only after the PC has had no keyboard, mouse or controller activity for the selected delay. Activity resets the timer, and fullscreen games or detected microphone calls defer blanking. Waking the screens lets the inactivity countdown start again. This option is off by default and does not change your automatic away settings.
+Compatible smart-TV controls are optional. Add and pair a TV you recognise and intend to control. Where supported, GhostToggle can send power commands; you can also enable **Wake my TV when I return to the PC** for a paired TV. Automatic wake depends on the TV model, its network settings, a correct MAC address where Wake-on-LAN is used, and the TV allowing network wake while off. A wake request being sent does not guarantee every TV will accept it.
 
-### Screen blanking and optional TV controls
+## Phone remote
 
-GhostToggle can cover a display with a black overlay and show it again later. **Blanking is not the same as turning off or disconnecting a monitor**: Windows and the display connection remain active. Use **Show screens**, the tray controls, or the available keyboard/mouse actions to restore the picture.
-
-Compatible smart-TV discovery and controls are optional and intended for your local home network. TV capabilities vary by model; only add and control a TV you recognise and intend to use with this PC.
-
-### Optional phone remote
-
-The phone remote is hosted by GhostToggle on your PC. Pair it using the QR code in **Settings → Phone remote**. Your phone and PC need to be on the same trusted home network, and GhostToggle must be running. Do not share the pairing QR code or expose the remote to the public internet using router port forwarding.
+Enable the remote in **Settings → Phone remote**, save your settings and scan the QR code shown by GhostToggle. Your phone and PC should be on the same trusted home network, and GhostToggle must be running. Do not share the pairing QR code or expose the remote to the public internet through router port forwarding.
 
 ## Updates
 
-Use **Check for updates** in GhostToggle or visit the [GitHub Releases page](https://github.com/0MrCrazy0/GhostToggle/releases) to get a newer installer. Download the installer attached to the newest release and run it to update. The application is designed to retain your settings and taught actions when updating, but keeping a backup of important configuration is always sensible.
+Use **Check for updates** in GhostToggle or visit [GitHub Releases](https://github.com/0MrCrazy0/GhostToggle/releases). Download and run the installer attached to the latest release. GhostToggle is designed to retain your settings and taught actions when updating, but keeping a backup of important configuration is sensible.
 
 ## Troubleshooting and support
 
-- **A status does not change:** make sure the target app is installed, open and signed in; check that its GhostToggle switch is enabled; then review the Activity area for details.
-- **A taught action no longer works:** the target app may have changed its interface. Run **Teach** again for the affected status.
-- **The phone remote cannot connect:** confirm both devices are on the same home Wi-Fi, GhostToggle is running, and Windows Firewall permits access on your trusted Private network.
-- **Screens remain blank:** use **Show screens** from the main window or tray, or move the mouse/press a key if the configured blanking mode supports that action.
+- **A status does not change:** Make sure the target app is installed, open and signed in. Check that its GhostToggle switch is enabled, then review the Activity area for details.
+- **A taught action stops working:** The target app may have changed its interface. Run **Teach** again for the affected status.
+- **The phone remote cannot connect:** Confirm both devices are on the same trusted Wi-Fi network, GhostToggle is running, and Windows Firewall permits access on your trusted Private network.
+- **The TV does not wake:** Check that the TV is paired, **Wake my TV when I return to the PC** is enabled, the saved MAC address is correct where required, and the TV supports network wake while powered off.
+- **Screens remain blank:** Use **Show screens** from the main window or system tray, or use the configured return-from-blank input action.
 
-For help, open [GitHub Issues](https://github.com/0MrCrazy0/GhostToggle/issues). Include your GhostToggle version, Windows version, which app is affected, what you expected to happen, and what happened instead. If you attach diagnostics, review the archive first and remove anything you do not want to share publicly.
+For help, [open a GitHub issue](https://github.com/0MrCrazy0/GhostToggle/issues). Include your GhostToggle version, Windows version, affected app or device, what you expected and what happened instead. If you attach diagnostics, review the archive first and remove anything you do not want to share publicly.
 
 ## Uninstall
 
-Open **Windows Settings → Apps → Installed apps**, find **GhostToggle**, and select **Uninstall**. If you also want to remove your saved user settings, review the GhostToggle data folder under `%LOCALAPPDATA%\GhostToggle` after uninstalling before deleting it.
-
-## Source code and contributions
-
-The source-code archive is intended for developers who want to inspect or build the project. It is not required for normal installation. If you are interested in contributing or reporting a problem, use the repository's Issues page and include clear reproduction steps.
+Open **Windows Settings → Apps → Installed apps**, find **GhostToggle** and select **Uninstall**. Your personal settings and taught actions are stored separately under `%LOCALAPPDATA%\GhostToggle`. Remove that folder only if you also want to delete your saved configuration and taught actions.
 
 ---
 
-**GhostToggle 2.8.18** · Free Windows utility
+<div align="center">
+  **GhostToggle 3.0.0** · Free Windows utility
+</div>
