@@ -19,7 +19,7 @@ GhostToggle brings your gaming presence into one place. Manage supported apps in
 - **Current version:** 3.0.0
 - **Platform:** Windows 10 and Windows 11 (64-bit)
 - **Price:** Free
-- **Download:** Windows installer from [GitHub Releases](https://github.com/0MrCrazy0/GhostToggle/releases/latest)
+- **Download:**  [Download the latest version](https://github.com/0MrCrazy0/GhostToggle/releases/latest) 
 
 GhostToggle works with the applications installed on your PC. It does not ask for your account passwords or tokens, and it does not inject into or modify your games. Supported actions vary by application.
 
