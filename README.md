@@ -16,12 +16,23 @@
 
 GhostToggle brings your gaming presence into one place. Manage supported apps individually or apply a shared status preset from the main window, Windows system tray, or optional phone remote on your home network.
 
-- **Current version:** 3.0.0
+- **Current version:** 5.0.0
 - **Platform:** Windows 10 and Windows 11 (64-bit)
 - **Price:** Free
-- **Download:**  [Download the latest version](https://github.com/0MrCrazy0/GhostToggle/releases/latest) 
+- **Download:** Windows installer from [GitHub Releases](https://github.com/0MrCrazy0/GhostToggle/releases/latest)
 
 GhostToggle works with the applications installed on your PC. It does not ask for your account passwords or tokens, and it does not inject into or modify your games. Supported actions vary by application.
+
+### Why GhostToggle is different
+
+Most tools handle one platform or require Stream Deck hardware, tokens, or browser extensions. GhostToggle is a self-contained Windows tray app that:
+
+- Controls **Steam** (official protocol), **Discord** (taught + smart clicks with safety bridge), **Xbox app**, and configurable launchers from one place
+- Offers one-click shared presets *and* per-app control
+- Adds away automation, screen blanking overlays, optional smart-TV wake, and a local phone remote
+- Never asks for passwords or Discord/Steam tokens and never injects into games
+
+It is designed to be the quiet daily driver you leave running so you stop thinking about presence management.
 
 ## Features
 
@@ -43,7 +54,7 @@ GhostToggle includes support for Steam, Discord and the Xbox app for Windows, wi
 ## Download and install
 
 1. Open the [latest GhostToggle release](https://github.com/0MrCrazy0/GhostToggle/releases/latest).
-2. In the **Assets** section, download the Windows installer named similar to `GhostToggle-Setup-3.0.0.exe` (the version number may change).
+2. In the **Assets** section, download the Windows installer named similar to `GhostToggle-Setup-5.0.0.exe` (the version number may change).
 3. Open the downloaded installer and follow the setup steps.
 4. Launch GhostToggle from the Windows Start menu or desktop shortcut.
 
@@ -107,5 +118,5 @@ Open **Windows Settings → Apps → Installed apps**, find **GhostToggle** and 
 ---
 
 <div align="center">
-  **GhostToggle 3.0.0** · Free Windows utility
+  **GhostToggle 5.0.0** · Free Windows utility
 </div>
