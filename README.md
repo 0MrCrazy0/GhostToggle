@@ -16,7 +16,7 @@
 
 GhostToggle brings your gaming presence into one place. Manage supported apps individually or apply a shared status preset from the main window, Windows system tray, or optional phone remote on your home network.
 
-- **Current version:** 6.0.0.0
+- **Current version:** Under Construction
 - **Platform:** Windows 10 and Windows 11 (64-bit)
 - **Price:** Free
 - **Download:** Windows installer from [GitHub Releases](https://github.com/0MrCrazy0/GhostToggle/releases/latest)
