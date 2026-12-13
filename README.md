@@ -16,7 +16,7 @@
 
 GhostToggle brings your gaming presence into one place. Manage supported apps individually or apply a shared status preset from the main window, Windows system tray, or optional phone remote on your home network.
 
-- **Current version:** Under Construction
+- **Current version:** 8.0.0.5
 - **Platform:** Windows 10 and Windows 11 (64-bit)
 - **Price:** Free
 - **Download:** Windows installer from [GitHub Releases](https://github.com/0MrCrazy0/GhostToggle/releases/latest)
@@ -29,7 +29,7 @@ Most tools handle one platform or require Stream Deck hardware, tokens, or brows
 
 - Controls **Steam** (official protocol), **Discord** (taught + smart clicks with safety bridge), **Xbox app**, and configurable launchers from one place
 - Offers one-click shared presets *and* per-app control
-- Adds away automation, screen blanking overlays, optional smart-TV wake, and a local phone remote
+- Adds two-stage Away/Idle → Invisible/Offline automation, independent screen blanking, optional smart-TV wake, and a local phone remote
 - Never asks for passwords or Discord/Steam tokens and never injects into games
 
 It is designed to be the quiet daily driver you leave running so you stop thinking about presence management.
@@ -40,7 +40,7 @@ It is designed to be the quiet daily driver you leave running so you stop thinki
 - **Individual app controls:** Change one app's status without changing the others.
 - **Supported apps and launchers:** Built-in support for Steam, Discord and the Xbox app for Windows, plus configurable profiles for supported launchers such as Battle.net, EA app, Ubisoft Connect, GOG Galaxy and Riot Client.
 - **System-tray controls:** Keep GhostToggle available from the Windows notification area for quick status and screen actions.
-- **Away automation:** Optionally detect PC inactivity, apply your chosen status, blank your screens after a delay and restore your previous statuses when you return.
+- **Away automation:** After the first inactivity delay, set Steam to Away and Discord to Idle; after an additional delay, set supported services to Invisible / Offline. Xbox changes only in stage two.
 - **Manual Invisible / Offline blanking:** An independent option can blank your screens after your PC has been idle for your selected delay after you manually set Invisible / Offline.
 - **Screen blanking:** Cover displays with a black overlay while keeping them connected to Windows.
 - **Optional smart-TV controls:** Pair a compatible TV on your local network, use available power controls and optionally wake it when you return to your PC.
@@ -54,7 +54,7 @@ GhostToggle includes support for Steam, Discord and the Xbox app for Windows, wi
 ## Download and install
 
 1. Open the [latest GhostToggle release](https://github.com/0MrCrazy0/GhostToggle/releases/latest).
-2. In the **Assets** section, download the Windows installer named similar to `GhostToggle-Setup-6.0.0.0.exe` (the version number may change).
+2. In the **Assets** section, download the Windows installer named similar to `GhostToggle-Setup-8.0.0.5.exe` (the version number may change).
 3. Open the downloaded installer and follow the setup steps.
 4. Launch GhostToggle from the Windows Start menu or desktop shortcut.
 
@@ -75,17 +75,23 @@ On first launch, follow the setup guide to choose the programs you want GhostTog
 
 ## Changing your status
 
-Use **Set all at once** to apply a shared status to enabled apps, or use the controls on an individual app row to change only that app. The exact status choices depend on what each target application supports; GhostToggle uses the closest supported equivalent for a shared preset.
+Use **Set all at once** to apply a shared status to enabled apps, or use the controls on an individual app row to change only that app. Added launchers can be disabled from their main-window row; the small red **Remove** button appears beside the switch only while disabled, and asks for confirmation before removing the launcher and its teaching. The exact status choices depend on what each target application supports; GhostToggle uses the closest supported equivalent for a shared preset.
 
 Some apps require one-time setup through **Teach**. Open the target app, choose **Teach** in GhostToggle, follow the on-screen instructions and save the action. If the target app changes its interface, you may need to teach that action again.
 
-The system-tray menu provides quick access to supported status presets and other available actions. Its status indicators use these meanings: green = Online, yellow = Away / Idle, red = Busy / Do Not Disturb, purple = Invisible / Offline, orange = unknown or failed, and white = no status known yet.
+The system-tray menu provides per-app status actions, Set all, saved presets, automation, screen/TV controls, direct Settings, diagnostics ZIP creation, the log folder, update checks and Quit. Its status indicators use these meanings: green = Online, yellow = Away / Idle, red = Busy / Do Not Disturb, purple = Invisible / Offline, orange = unknown or failed, and white = no status known yet.
 
 ## Automation and returning to your PC
 
-In **Settings**, you can configure GhostToggle to detect when your PC has been idle, apply a selected status such as Away / Idle, blank your screens after a further delay, and restore your previous statuses when you return. You choose the delays and whether restoration happens automatically or asks you first.
+In **Settings → When I leave my PC**, choose three timing options and behaviours:
 
-This is separate from **Settings → Screens → Blank my screens when I manually set Invisible / Offline**. When enabled, successfully setting Invisible / Offline yourself starts an inactivity timer. Keyboard, mouse or controller activity resets that timer. Full-screen games and detected microphone calls defer blanking. This option is off by default and does not replace the automatic away settings.
+- After the first inactivity delay, Steam changes to Away and Discord changes to Idle. Xbox remains unchanged because it has no Away state.
+- After the additional delay, supported services change to Invisible / Offline; Xbox can change to Offline at this stage.
+- Screen blanking has its own timer measured from the last mouse, keyboard or controller activity. It can expire before or after either status stage.
+
+When you return, GhostToggle wakes the screens, sends the configured Wake-on-LAN signal to opted-in TVs before unblanking, and restores only the statuses it actually changed. If you manually change a service's status while away, GhostToggle leaves that service alone. Fullscreen games/videos do not stop the timers; click-based status changes wait safely until the fullscreen window is no longer in front; GhostToggle does not automatically minimise or close your game/movie. Microphone detection does not control this automation.
+
+This is separate from **Settings → Screens → Blank my screens when I manually set Invisible / Offline**. When enabled, successfully setting Invisible / Offline yourself starts its own inactivity timer. Keyboard, mouse or controller activity resets that timer. This manual-Invisible option retains its separate fullscreen/call safeguards and is off by default.
 
 ## Screen blanking and smart-TV controls
 
@@ -118,5 +124,5 @@ Open **Windows Settings → Apps → Installed apps**, find **GhostToggle** and 
 ---
 
 <div align="center">
-  **GhostToggle 6.0.0.0** · Free Windows utility
+  **GhostToggle 8.0.0.5** · Free Windows utility
 </div>
