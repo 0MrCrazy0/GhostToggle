@@ -16,7 +16,7 @@
 
 GhostToggle brings your gaming presence into one place. Manage supported apps individually or apply a shared status preset from the main window, Windows system tray, or optional phone remote on your home network.
 
-- **Current version:** 8.0.0.31
+- **Current version:** 8.0.0.32
 - **Platform:** Windows 10 and Windows 11 (64-bit)
 - **Price:** Free
 - **Download:** Windows installer from [GitHub Releases](https://github.com/0MrCrazy0/GhostToggle/releases/latest)
@@ -33,6 +33,22 @@ Most tools handle one platform or require Stream Deck hardware, tokens, or brows
 - Never asks for passwords or Discord/Steam tokens and never injects into games
 
 It is designed to be the quiet daily driver you leave running so you stop thinking about presence management.
+
+
+
+## Account safety (read this)
+
+GhostToggle is a **local Windows tool**. It does not inject into games, does not
+modify game memory, and does not talk to game anti-cheat systems.
+
+| Service | Method | Notes |
+|---|---|---|
+| **Steam** | Official `steam://friends/status/...` links | Valve’s own URI scheme. Lowest practical risk for presence. |
+| **Discord** | Desktop UI Automation (Smart Control) | Discord forbids API self-bots. GhostToggle does **not** use the Discord API or your token; it drives the official desktop app. That is still third-party automation. **Use at your own risk.** |
+| **Xbox app** | Desktop UI Automation | UI automation of the Xbox app. **Use at your own risk.** |
+| **Other launchers** | Opt-in only (not offered on first run) | Battle.net, Epic, EA, etc. are **not** auto-enabled. Their terms often restrict bots/automation. |
+
+**No third-party tool can promise zero ban risk.** For the lowest risk, enable **Steam only** and leave Discord/Xbox off. By using Discord or Xbox features you accept that risk.
 
 ## Features
 
@@ -54,7 +70,7 @@ GhostToggle includes support for Steam, Discord and the Xbox app for Windows, wi
 ## Download and install
 
 1. Open the [latest GhostToggle release](https://github.com/0MrCrazy0/GhostToggle/releases/latest).
-2. In the **Assets** section, download the Windows installer named similar to `GhostToggle-Setup-8.0.0.31.exe` (the version number may change).
+2. In the **Assets** section, download the Windows installer named similar to `GhostToggle-Setup-8.0.0.32.exe` (the version number may change).
 3. Open the downloaded installer and follow the setup steps.
 4. Launch GhostToggle from the Windows Start menu or desktop shortcut.
 
@@ -124,5 +140,5 @@ Open **Windows Settings → Apps → Installed apps**, find **GhostToggle** and 
 ---
 
 <div align="center">
-  **GhostToggle 8.0.0.31** · Free Windows utility
+  **GhostToggle 8.0.0.32** · Free Windows utility
 </div>
