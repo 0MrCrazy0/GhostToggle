@@ -16,7 +16,7 @@
 
 GhostToggle brings your gaming presence into one place. Manage supported apps individually or apply a shared status preset from the main window, Windows system tray, or optional phone remote on your home network.
 
-- **Current version:** 8.0.0.5
+- **Current version:** 8.0.0.31
 - **Platform:** Windows 10 and Windows 11 (64-bit)
 - **Price:** Free
 - **Download:** Windows installer from [GitHub Releases](https://github.com/0MrCrazy0/GhostToggle/releases/latest)
@@ -54,7 +54,7 @@ GhostToggle includes support for Steam, Discord and the Xbox app for Windows, wi
 ## Download and install
 
 1. Open the [latest GhostToggle release](https://github.com/0MrCrazy0/GhostToggle/releases/latest).
-2. In the **Assets** section, download the Windows installer named similar to `GhostToggle-Setup-8.0.0.5.exe` (the version number may change).
+2. In the **Assets** section, download the Windows installer named similar to `GhostToggle-Setup-8.0.0.31.exe` (the version number may change).
 3. Open the downloaded installer and follow the setup steps.
 4. Launch GhostToggle from the Windows Start menu or desktop shortcut.
 
@@ -124,5 +124,5 @@ Open **Windows Settings → Apps → Installed apps**, find **GhostToggle** and 
 ---
 
 <div align="center">
-  **GhostToggle 8.0.0.5** · Free Windows utility
+  **GhostToggle 8.0.0.31** · Free Windows utility
 </div>
