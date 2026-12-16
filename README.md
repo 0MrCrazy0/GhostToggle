@@ -1,12 +1,12 @@
 # GhostToggle
 
-![GhostToggle](assets/branding/ghosttoggle-social-preview.png)
+![GhostToggle social preview](assets/branding/ghosttoggle-social-preview.png)
 
 **One-click presence control for Steam, Discord, Xbox and supported game launchers.**
 
 GhostToggle lets you manage your gaming status from one Windows app, its system-tray menu, or an optional phone remote on your home network. Set each app individually or apply a shared status preset across enabled apps.
 
-- **Current version:** 8.0.0.42
+- **Current version:** 8.0.0.43
 - **Windows:** Windows 10 and Windows 11 (64-bit)
 - **Price:** Free
 - **Website:** https://0mrcrazy0.github.io/GhostToggle/
@@ -17,7 +17,7 @@ GhostToggle does not ask for your account passwords or tokens. It works with the
 ## Download and install
 
 1. Open [GitHub Releases](https://github.com/0MrCrazy0/GhostToggle/releases/latest).
-2. Download `GhostToggle-Setup-8.0.0.42.exe` from the latest release.
+2. Download `GhostToggle-Setup-8.0.0.43.exe` from the latest release.
 3. Run the installer and follow the setup steps.
 4. Launch GhostToggle from the Start menu or desktop shortcut.
 
