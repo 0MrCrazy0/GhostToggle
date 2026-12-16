@@ -6,7 +6,7 @@
 
 GhostToggle lets you manage your gaming status from one Windows app, its system-tray menu, or an optional phone remote on your home network. Set each app individually or apply a shared status preset across enabled apps.
 
-- **Current version:** 8.0.0.34
+- **Current version:** 8.0.0.42
 - **Windows:** Windows 10 and Windows 11 (64-bit)
 - **Price:** Free
 - **Website:** https://0mrcrazy0.github.io/GhostToggle/
@@ -17,7 +17,7 @@ GhostToggle does not ask for your account passwords or tokens. It works with the
 ## Download and install
 
 1. Open [GitHub Releases](https://github.com/0MrCrazy0/GhostToggle/releases/latest).
-2. Download `GhostToggle-Setup-8.0.0.34.exe` from the latest release.
+2. Download `GhostToggle-Setup-8.0.0.42.exe` from the latest release.
 3. Run the installer and follow the setup steps.
 4. Launch GhostToggle from the Start menu or desktop shortcut.
 
@@ -29,7 +29,7 @@ If Windows shows **"Windows protected your PC"**, click **More info**, then **Ru
 
 The setup guide helps you choose which programs GhostToggle can control, review connected screens, configure optional away automation, and pair a phone remote if wanted. You can revisit these choices in Settings at any time.
 
-Steam and Discord are ready to use on supported installations. Xbox and some launcher status menus require one-time teaching: open the target app, choose **Teach** in GhostToggle, follow the on-screen instructions, then save the recorded action. Teaching records the status-menu interaction, not your password.
+Steam and Discord are ready to use on supported installations. Xbox Smart Control works without teaching by locating the Xbox profile menu; turn Xbox Smart Control off only if you want to use saved Xbox Teachings. Some other launcher status menus require one-time teaching: open the target app, choose **Teach** in GhostToggle, follow the on-screen instructions, then save the recorded action. Teaching records the status-menu interaction, not your password.
 
 ## Change your status
 
